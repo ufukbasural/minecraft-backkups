@@ -1,0 +1,26 @@
+{
+  "placements": [
+    {
+      "id": "e884e39a-ff7b-480f-ae56-5f118847e4ee",
+      "file_name": "netherportal.litematic",
+      "display_name": "Unnamed",
+      "hash": "77c14298-cd96-3d61-a25b-049ec30cf2de",
+      "origin": {
+        "position": [
+          -16362,
+          63,
+          770
+        ],
+        "dimension": "minecraft:overworld"
+      },
+      "rotation": "NONE",
+      "mirror": "NONE",
+      "owner": {
+        "uuid": "93abaa9e-7871-4180-91f2-44a5c7303c30",
+        "name": "FFAKO"
+      },
+      "litematicVersion": 7,
+      "dataVersion": 4903
+    }
+  ]
+}

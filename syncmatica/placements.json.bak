@@ -1,0 +1,26 @@
+{
+  "placements": [
+    {
+      "id": "394cc082-09ac-4dc5-b90f-595175e19eb9",
+      "file_name": "Rocket Factory (26s-R,25s-GP)-from-abfielder.litematic",
+      "display_name": "Rocket Factory and Gunpowder Farm ",
+      "hash": "5a1bb8f5-e851-3432-a81f-dd4f90b41edf",
+      "origin": {
+        "position": [
+          -19014,
+          66,
+          162
+        ],
+        "dimension": "minecraft:overworld"
+      },
+      "rotation": "NONE",
+      "mirror": "NONE",
+      "owner": {
+        "uuid": "93abaa9e-7871-4180-91f2-44a5c7303c30",
+        "name": "FFAKO"
+      },
+      "litematicVersion": 7,
+      "dataVersion": 4903
+    }
+  ]
+}
